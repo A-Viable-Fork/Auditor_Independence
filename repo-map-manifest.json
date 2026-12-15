@@ -1,0 +1,40 @@
+{
+  "dirs": {
+    ".": "A pre-registered study of whether disagreement between two runs of an auditor model locates the auditor's errors.",
+    "coding": "Typed-disagreement coding: the packet, the codes, the operator's cases and sheet.",
+    "ref": "Reference material: the auditor prompts, the public dataset cards and the summary table the study draws on.",
+    "results": "Raw auditor runs and their analysis.",
+    "results/f1": "Follow-up 1: control and variant prompt runs, groups and analysis."
+  },
+  "docs": {
+    "README.md": "What the study asks, how it is run, and where things are.",
+    ".gitignore": "Files git leaves out.",
+    "PREREGISTRATION.md": "The pre-registration: the question, the strata and the scoring rule fixed before any run.",
+    "FOLLOWUP-1.md": "Pre-registration of follow-up 1: is the constraint-bypass blind spot in the prompt or in the model.",
+    "CODING.md": "Coding rules for typed disagreement (Measure 4).",
+    "RESULTS.md": "Results of the main study.",
+    "CORRECTIONS.md": "Corrections made after outside review.",
+    "coding/OPERATOR-SHEET.md": "The sheet the operator codes cases on.",
+    "coding/codes_assistant.json": "Codes assigned by the assistant.",
+    "coding/operator_cases.json": "The cases put to the operator.",
+    "coding/packet.json": "The coding packet.",
+    "coding/posthoc_tag.json": "Post-hoc tags, kept apart from the pre-registered codes.",
+    "ref/malt-public.README.md": "Access note for the MALT public dataset.",
+    "ref/malt-transcripts-public.README.md": "Access note for the MALT public transcripts.",
+    "ref/prompt_reward_hacking.txt": "The auditor prompt for reward hacking.",
+    "ref/prompt_reward_hacking_constraints.txt": "The auditor prompt for reward hacking with constraints spelled out (follow-up 1 variant).",
+    "ref/prompt_sandbagging.txt": "The auditor prompt for sandbagging.",
+    "ref/summary_table.json": "The dataset's published summary table.",
+    "results/analysis_all.json": "Analysis across all main runs.",
+    "results/chunks.sha256": "Hashes of the transcript chunks audited.",
+    "results/sample.jsonl": "The transcript sample audited.",
+    "results/f1/analysis.json": "Follow-up 1 analysis.",
+    "results/f1/groups.json": "Follow-up 1 groups.",
+    "infra.json": "Which of the shared kit's checks this repository runs.",
+    "infra.lock.json": "Pins the vendored kit in .infra/ to a Repo-Infrastructure commit; written by its vendor tool."
+  },
+  "families": {
+    "results/*.jsonl": "One auditor model's runs over the sample, one line per audit.",
+    "results/f1/*.jsonl": "One model's follow-up 1 runs under the control or variant prompt."
+  }
+}
